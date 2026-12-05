@@ -1,0 +1,13 @@
+section,label,orders,low,low_pct,avg_review,late,late_pct,times_base,median_days,came_back,back_pct
+days_late,1 On time or early,89443,8290,9.27,4.29,,,,,,
+days_late,2 Late 1 to 3 days,1852,595,32.13,3.29,,,,,,
+days_late,3 Late 4 to 7 days,1748,1182,67.62,2.1,,,,,,
+days_late,4 Late 8+ days,2781,2205,79.29,1.7,,,,,,
+peak_slow,"Other states, other months",57698,,,,1999,3.46,1.0,,,
+peak_slow,"Slow states, other months",17170,,,,1284,7.48,2.2,,,
+peak_slow,"Other states, peak months",15888,,,,1689,10.63,3.1,,,
+peak_slow,"Slow states, peak months",4804,,,,1406,29.27,8.5,,,
+distance,Seller in the same state,34026,,10.01,,1535,4.51,,7.0,,
+distance,Seller in another state,60537,,13.66,,4834,7.99,,13.0,,
+come_back,First order on time,51530,,,,,,,,2071,4.02
+come_back,First order late,3586,,,,,,,,108,3.01

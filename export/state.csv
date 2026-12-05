@@ -1,0 +1,28 @@
+customer_state,state_name,macro_region,orders,late,late_pct,median_days,avg_review,is_slow
+SP,São Paulo,South-east,40266,1786,4.44,7.0,4.25,false
+RJ,Rio de Janeiro,South-east,12211,1456,11.92,12.0,3.97,true
+MG,Minas Gerais,South-east,11285,505,4.47,10.0,4.19,false
+RS,Rio Grande do Sul,South,5326,321,6.03,13.0,4.18,false
+PR,Paraná,South,4900,194,3.96,10.0,4.24,false
+SC,Santa Catarina,South,3519,284,8.07,13.0,4.13,false
+BA,Bahia,North-east,3229,384,11.89,17.0,3.93,true
+DF,Distrito Federal,Centre-West,2070,118,5.7,11.0,4.13,false
+ES,Espírito Santo,South-east,1969,205,10.41,14.0,4.08,true
+GO,Goiás,Centre-West,1946,124,6.37,14.0,4.1,false
+PE,Pernambuco,North-east,1579,149,9.44,16.0,4.08,false
+CE,Ceará,North-east,1273,174,13.67,18.0,3.94,true
+PA,Pará,North,933,100,10.72,21.0,3.91,true
+MT,Mato Grosso,Centre-West,879,51,5.8,16.0,4.15,false
+MA,Maranhão,North-east,712,122,17.13,19.0,3.83,true
+MS,Mato Grosso do Sul,Centre-West,699,68,9.73,14.0,4.16,false
+PB,Paraíba,North-east,512,52,10.16,18.0,4.08,true
+RN,Rio Grande do Norte,North-east,471,43,9.13,16.0,4.15,false
+PI,Piauí,North-east,471,65,13.8,16.0,3.99,true
+AL,Alagoas,North-east,394,82,20.81,22.0,3.85,true
+SE,Sergipe,North-east,334,50,14.97,18.0,3.91,true
+TO,Tocantins,North,273,27,9.89,16.0,4.15,false
+RO,Rondônia,North,242,7,2.89,18.0,4.17,false
+AM,Amazonas,North,144,4,2.78,26.0,4.24,false
+AC,Acre,North,80,3,3.75,18.0,4.09,false
+AP,Amapá,North,66,2,3.03,25.0,4.24,false
+RR,Roraima,North,41,5,12.2,25.0,3.9,false

@@ -1,0 +1,201 @@
+grp,n,col,row,is_low
+On time,0,0,0,true
+On time,1,1,0,true
+On time,2,2,0,true
+On time,3,3,0,true
+On time,4,4,0,true
+On time,5,5,0,true
+On time,6,6,0,true
+On time,7,7,0,true
+On time,8,8,0,true
+On time,9,9,0,false
+On time,10,0,1,false
+On time,11,1,1,false
+On time,12,2,1,false
+On time,13,3,1,false
+On time,14,4,1,false
+On time,15,5,1,false
+On time,16,6,1,false
+On time,17,7,1,false
+On time,18,8,1,false
+On time,19,9,1,false
+On time,20,0,2,false
+On time,21,1,2,false
+On time,22,2,2,false
+On time,23,3,2,false
+On time,24,4,2,false
+On time,25,5,2,false
+On time,26,6,2,false
+On time,27,7,2,false
+On time,28,8,2,false
+On time,29,9,2,false
+On time,30,0,3,false
+On time,31,1,3,false
+On time,32,2,3,false
+On time,33,3,3,false
+On time,34,4,3,false
+On time,35,5,3,false
+On time,36,6,3,false
+On time,37,7,3,false
+On time,38,8,3,false
+On time,39,9,3,false
+On time,40,0,4,false
+On time,41,1,4,false
+On time,42,2,4,false
+On time,43,3,4,false
+On time,44,4,4,false
+On time,45,5,4,false
+On time,46,6,4,false
+On time,47,7,4,false
+On time,48,8,4,false
+On time,49,9,4,false
+On time,50,0,5,false
+On time,51,1,5,false
+On time,52,2,5,false
+On time,53,3,5,false
+On time,54,4,5,false
+On time,55,5,5,false
+On time,56,6,5,false
+On time,57,7,5,false
+On time,58,8,5,false
+On time,59,9,5,false
+On time,60,0,6,false
+On time,61,1,6,false
+On time,62,2,6,false
+On time,63,3,6,false
+On time,64,4,6,false
+On time,65,5,6,false
+On time,66,6,6,false
+On time,67,7,6,false
+On time,68,8,6,false
+On time,69,9,6,false
+On time,70,0,7,false
+On time,71,1,7,false
+On time,72,2,7,false
+On time,73,3,7,false
+On time,74,4,7,false
+On time,75,5,7,false
+On time,76,6,7,false
+On time,77,7,7,false
+On time,78,8,7,false
+On time,79,9,7,false
+On time,80,0,8,false
+On time,81,1,8,false
+On time,82,2,8,false
+On time,83,3,8,false
+On time,84,4,8,false
+On time,85,5,8,false
+On time,86,6,8,false
+On time,87,7,8,false
+On time,88,8,8,false
+On time,89,9,8,false
+On time,90,0,9,false
+On time,91,1,9,false
+On time,92,2,9,false
+On time,93,3,9,false
+On time,94,4,9,false
+On time,95,5,9,false
+On time,96,6,9,false
+On time,97,7,9,false
+On time,98,8,9,false
+On time,99,9,9,false
+Late,0,0,0,true
+Late,1,1,0,true
+Late,2,2,0,true
+Late,3,3,0,true
+Late,4,4,0,true
+Late,5,5,0,true
+Late,6,6,0,true
+Late,7,7,0,true
+Late,8,8,0,true
+Late,9,9,0,true
+Late,10,0,1,true
+Late,11,1,1,true
+Late,12,2,1,true
+Late,13,3,1,true
+Late,14,4,1,true
+Late,15,5,1,true
+Late,16,6,1,true
+Late,17,7,1,true
+Late,18,8,1,true
+Late,19,9,1,true
+Late,20,0,2,true
+Late,21,1,2,true
+Late,22,2,2,true
+Late,23,3,2,true
+Late,24,4,2,true
+Late,25,5,2,true
+Late,26,6,2,true
+Late,27,7,2,true
+Late,28,8,2,true
+Late,29,9,2,true
+Late,30,0,3,true
+Late,31,1,3,true
+Late,32,2,3,true
+Late,33,3,3,true
+Late,34,4,3,true
+Late,35,5,3,true
+Late,36,6,3,true
+Late,37,7,3,true
+Late,38,8,3,true
+Late,39,9,3,true
+Late,40,0,4,true
+Late,41,1,4,true
+Late,42,2,4,true
+Late,43,3,4,true
+Late,44,4,4,true
+Late,45,5,4,true
+Late,46,6,4,true
+Late,47,7,4,true
+Late,48,8,4,true
+Late,49,9,4,true
+Late,50,0,5,true
+Late,51,1,5,true
+Late,52,2,5,true
+Late,53,3,5,true
+Late,54,4,5,true
+Late,55,5,5,true
+Late,56,6,5,true
+Late,57,7,5,true
+Late,58,8,5,true
+Late,59,9,5,true
+Late,60,0,6,true
+Late,61,1,6,true
+Late,62,2,6,false
+Late,63,3,6,false
+Late,64,4,6,false
+Late,65,5,6,false
+Late,66,6,6,false
+Late,67,7,6,false
+Late,68,8,6,false
+Late,69,9,6,false
+Late,70,0,7,false
+Late,71,1,7,false
+Late,72,2,7,false
+Late,73,3,7,false
+Late,74,4,7,false
+Late,75,5,7,false
+Late,76,6,7,false
+Late,77,7,7,false
+Late,78,8,7,false
+Late,79,9,7,false
+Late,80,0,8,false
+Late,81,1,8,false
+Late,82,2,8,false
+Late,83,3,8,false
+Late,84,4,8,false
+Late,85,5,8,false
+Late,86,6,8,false
+Late,87,7,8,false
+Late,88,8,8,false
+Late,89,9,8,false
+Late,90,0,9,false
+Late,91,1,9,false
+Late,92,2,9,false
+Late,93,3,9,false
+Late,94,4,9,false
+Late,95,5,9,false
+Late,96,6,9,false
+Late,97,7,9,false
+Late,98,8,9,false
+Late,99,9,9,false

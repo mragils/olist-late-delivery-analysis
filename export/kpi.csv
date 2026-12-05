@@ -1,0 +1,2 @@
+orders,late,late_pct,avg_review,low,low_pct,low_from_late,low_pct_late,low_pct_ontime,low_ratio,peak_orders,peak_late,peak_late_pct,off_late_pct,slow_orders,slow_late,slow_late_pct,other_late_pct,excess_peak,excess_slow,late_13,gap_all,gap_13,avoided_peak_season,avoided_slow_states,avoided_estimates,avoided_drop_sellers,pct_peak_season,pct_slow_states,pct_estimates,pct_drop_sellers
+95824,6381,6.66,4.16,12272,12.81,3982,62.4,9.27,6.7,20692,3095,14.96,4.39,22038,2690,12.24,5.01,2186.0,690.0,1091,53.13,22.86,581.0,183.0,125.0,71.0,4.7,1.5,1.0,0.6
